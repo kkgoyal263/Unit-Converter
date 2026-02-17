@@ -1,0 +1,109 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Page background */
+body {
+  background: #e9f5f1;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main container */
+.container {
+  width: 350px;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Purple header */
+.header {
+  background: #5b3df5;
+  color: white;
+  text-align: center;
+
+  padding: 25px 20px;
+}
+
+/* Title */
+.header h1 {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+#input-box {
+  width: 120px;
+  height: 60px;
+
+  background: transparent;
+
+  border: 2px solid rgba(255,255,255,0.4);
+  border-radius: 8px;
+
+  text-align: center;
+  font-size: 36px;
+  font-weight: bold;
+  color: white;
+
+  outline: none;
+
+  margin: 0 auto 15px;
+  display: block;
+}
+
+
+/* Convert button */
+.header button {
+  background: white;
+  color: #5b3df5;
+
+  border: none;
+  padding: 8px 20px;
+
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.header button:hover {
+  background: #f1f1f1;
+}
+
+/* Results section */
+.results {
+  padding: 20px;
+}
+
+/* Each card */
+.card {
+  background: #f8f8f8;
+  padding: 15px;
+
+  border-radius: 8px;
+  margin-bottom: 15px;
+
+  text-align: center;
+}
+
+/* Card title */
+.card h3 {
+  font-size: 15px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+/* Card text */
+.card p {
+  font-size: 13px;
+  color: #555;
+}
